@@ -16,8 +16,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.
 ## Project Structure
 ```text
 Titanic_Survival_Prediction/
-├── notebooks/
-│   └── Titanic_Survival_Analysis.ipynb
+├── Titanic_Survival_Analysis.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
